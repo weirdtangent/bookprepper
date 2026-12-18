@@ -30,7 +30,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "prisma": "^7.10.1",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   }
 }
