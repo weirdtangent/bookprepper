@@ -29,8 +29,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "prisma": "^7.10.1",
-    "tsx": "^4.23.15",
+    "prisma": "^8.0.2",
+    "tsx": "^4.23.18",
     "typescript": "^6.0.3"
   }
 }
